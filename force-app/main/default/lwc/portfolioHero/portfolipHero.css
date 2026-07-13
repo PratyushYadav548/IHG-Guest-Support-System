@@ -1,0 +1,31 @@
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px;
+    background: #f5f7fa;
+}
+
+.left {
+    max-width: 50%;
+}
+
+.left h1 {
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.left p {
+    font-size: 18px;
+    margin: 20px 0;
+}
+
+.right img {
+    width: 400px;
+}
+
+/* Hover animation */
+.hero:hover {
+    transform: scale(1.01);
+    transition: 0.3s;
+}

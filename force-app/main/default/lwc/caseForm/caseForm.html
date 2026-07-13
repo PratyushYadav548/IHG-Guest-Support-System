@@ -1,0 +1,39 @@
+<template>
+    <lightning-card title="IHG Guest Support">
+        
+        <div class="slds-p-around_medium">
+
+            <!-- Subject -->
+            <lightning-input 
+                label="Subject"
+                value={subject}
+                onchange={handleSubject}>
+            </lightning-input>
+
+            <!-- Description -->
+            <lightning-textarea 
+                label="Description"
+                value={description}
+                onchange={handleDescription}>
+            </lightning-textarea>
+
+            <!-- Email (IMPORTANT) -->
+            <lightning-input 
+                label="Email"
+                type="email"
+                value={email}
+                onchange={handleEmail}>
+            </lightning-input>
+
+            <br/>
+
+            <!-- Submit Button -->
+            <lightning-button 
+                variant="brand"
+                label="Submit Case"
+                onclick={handleSubmit}>
+            </lightning-button>
+
+        </div>
+    </lightning-card>
+</template>

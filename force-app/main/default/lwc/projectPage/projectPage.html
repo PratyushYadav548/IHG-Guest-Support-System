@@ -1,0 +1,12 @@
+<template>
+    <template if:true={project}>
+        <div style="padding:20px;">
+            <h1>{project.Name}</h1>
+            <p>{project.Description__c}</p>
+        </div>
+    </template>
+
+    <template if:true={error}>
+        <p style="color:red;">Error loading project</p>
+    </template>
+</template>
